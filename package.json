@@ -1,0 +1,25 @@
+{
+  "name": "@authzerodotdev/authzero",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Check tokens and webhooks from AuthZero, get tokens for services, and ask for access decisions",
+  "license": "Apache-2.0",
+  "homepage": "https://developers.authzero.dev/sdks",
+  "repository": "github:authzerodotdev/authzero-js",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "types": "./src/index.d.ts",
+  "files": ["src"],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  }
+}
